@@ -1,4 +1,4 @@
-# RegexToDfa
+# Regex to DFA
 
 ## 📝 Descriere
 
@@ -39,8 +39,8 @@ Conversia de la expresie regulată la DFA se realizează în trei etape principa
 
 1. Clonați repository-ul:
    ```bash
-   git clone https://github.com/MihaiPMC/RegexToDfa.git
-   cd RegexToDfa
+   git clone https://github.com/MihaiPMC/RegexToDfa.git regex-to-dfa
+   cd regex-to-dfa
    ```
 
 2. Rulați aplicația:
